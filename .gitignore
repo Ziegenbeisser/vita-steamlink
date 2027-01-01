@@ -1,0 +1,12 @@
+# Build results
+/builds/
+*.vpk
+__pycache__/
+
+# Cloned and patched separately, see README.md
+/third_party/ihslib/
+
+# Local only
+/site/
+/catalog/
+/tools/vita_ip.txt
