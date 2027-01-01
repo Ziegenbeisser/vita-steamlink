@@ -8,6 +8,11 @@ your network, pairs with them, and streams games to the Vita with video, audio a
 > **Status: beta.** Pairing, video, audio and controls run on real hardware. The log file (see
 > [Troubleshooting](#troubleshooting)) helps when something does not.
 
+| | |
+| --- | --- |
+| ![List of computers](docs/screenshots/computers.png) | ![Pairing with a PIN](docs/screenshots/pairing.png) |
+| ![Picture settings](docs/screenshots/settings.png) | ![Rear touch zone editor](docs/screenshots/rear-touch-zones.png) |
+
 ## How it works
 
 | Part | Implementation |
